@@ -11,21 +11,21 @@
 #这些还不知道好不好用
 
 
-# 【2026-12-01 检查】以下 huuc.edu.cn 行为华中科大教育网内网地址，公网不可达（实测超时），整体注释停用。恢复：去掉行首 #
-# CCTV-1,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8$!
-# CCTV-2,http://iptv.huuc.edu.cn/hls/cctv2hd.m3u8$!
-# CCTV-3,http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8$!
-# CCTV-4,http://iptv.huuc.edu.cn/hls/cctv4hd.m3u8$!
-# CCTV-5,http://iptv.huuc.edu.cn/hls/cctv5hd.m3u8$!
-# CCTV-6,http://iptv.huuc.edu.cn/hls/cctv6hd.m3u8$!
-# CCTV-7,http://iptv.huuc.edu.cn/hls/cctv7hd.m3u8$!
-# CCTV-8,http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8$!
-# CCTV-9,http://iptv.huuc.edu.cn/hls/cctv9hd.m3u8$!
-# CCTV-10,http://iptv.huuc.edu.cn/hls/cctv10hd.m3u8$!
-# CCTV-11,http://iptv.huuc.edu.cn/hls/cctv11hd.m3u8$!
-# CCTV-12,http://iptv.huuc.edu.cn/hls/cctv12hd.m3u8$!
-# CCTV-13,http://iptv.huuc.edu.cn/hls/cctv13hd.m3u8$!
-# CCTV-14,http://iptv.huuc.edu.cn/hls/cctv14hd.m3u8$!
+# 【2026-12-04 调整】以下 14 条央视频道源恢复启用并去掉 $! 白名单标记，改为普通本地源参与测速（whitelist.txt 中的相同条目已删除）；测速通过才进入结果，当前网络出口到 iptv.huuc.edu.cn 的 TCP/HTTP 实测超时不可达，测速失败将自动不入选。
+CCTV-1,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
+CCTV-2,http://iptv.huuc.edu.cn/hls/cctv2hd.m3u8
+CCTV-3,http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8
+CCTV-4,http://iptv.huuc.edu.cn/hls/cctv4hd.m3u8
+CCTV-5,http://iptv.huuc.edu.cn/hls/cctv5hd.m3u8
+CCTV-6,http://iptv.huuc.edu.cn/hls/cctv6hd.m3u8
+CCTV-7,http://iptv.huuc.edu.cn/hls/cctv7hd.m3u8
+CCTV-8,http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8
+CCTV-9,http://iptv.huuc.edu.cn/hls/cctv9hd.m3u8
+CCTV-10,http://iptv.huuc.edu.cn/hls/cctv10hd.m3u8
+CCTV-11,http://iptv.huuc.edu.cn/hls/cctv11hd.m3u8
+CCTV-12,http://iptv.huuc.edu.cn/hls/cctv12hd.m3u8
+CCTV-13,http://iptv.huuc.edu.cn/hls/cctv13hd.m3u8
+CCTV-14,http://iptv.huuc.edu.cn/hls/cctv14hd.m3u8
 
 
 
@@ -1533,15 +1533,15 @@ CCTV-3,https://gcalic.v.myalicdn.com/gc/syns01_1/index.m3u8
 恒宗,https://gcalic.v.myalicdn.com/gc/hsxkssqdzrqj_1/index.m3u8?contentid=2820180516001
 恒山悬空寺全景,http://gcksc.v.kcdnvip.com/gc/hsxksqj_1/index.m3u8
 恒山悬空寺全景,https://gcalic.v.myalicdn.com/gc/hsxksqj_1/index.m3u8
-新疆天山(定海神针),http://gctxyc.liveplay.myqcloud.com/gc/xjtcdhsz_1/index.m3u8
-新疆天山(定海神针),http://gcksc.v.kcdnvip.com/gc/xjtcdhsz_1/index.m3u8
-新疆天山(定海神针),https://gcalic.v.myalicdn.com/gc/xjtcdhsz_1/index.m3u8
-新疆天山(海西平台),http://gcksc.v.kcdnvip.com/gc/xjtchxpt_1/index.m3u8
-新疆天山(海西平台),https://gcalic.v.myalicdn.com/gc/xjtchxpt_1/index.m3u8
-新疆天山(灯杆山),http://gcksc.v.kcdnvip.com/gc/xjtcdgs_1/index.m3u8
-新疆天山(灯杆山),https://gcalic.v.myalicdn.com/gc/xjtcdgs_1/index.m3u8
-新疆天山(马牙山),http://gcksc.v.kcdnvip.com/gc/xjtcmys_1/index.m3u8
-新疆天山(马牙山),https://gcalic.v.myalicdn.com/gc/xjtcmys_1/index.m3u8
+新疆天山定海神针,http://gctxyc.liveplay.myqcloud.com/gc/xjtcdhsz_1/index.m3u8
+新疆天山定海神针,http://gcksc.v.kcdnvip.com/gc/xjtcdhsz_1/index.m3u8
+新疆天山定海神针,https://gcalic.v.myalicdn.com/gc/xjtcdhsz_1/index.m3u8
+新疆天山海西平台,http://gcksc.v.kcdnvip.com/gc/xjtchxpt_1/index.m3u8
+新疆天山海西平台,https://gcalic.v.myalicdn.com/gc/xjtchxpt_1/index.m3u8
+新疆天山灯杆山,http://gcksc.v.kcdnvip.com/gc/xjtcdgs_1/index.m3u8
+新疆天山灯杆山,https://gcalic.v.myalicdn.com/gc/xjtcdgs_1/index.m3u8
+新疆天山马牙山,http://gcksc.v.kcdnvip.com/gc/xjtcmys_1/index.m3u8
+新疆天山马牙山,https://gcalic.v.myalicdn.com/gc/xjtcmys_1/index.m3u8
 日月石,http://gcksc.v.kcdnvip.com/gc/tyhjrys_1/index.m3u8
 日月石,https://gcalic.v.myalicdn.com/gc/tyhjrys_1/index.m3u8
 普陀山,http://gcksc.v.kcdnvip.com/gc/pts01_1/index.m3u8

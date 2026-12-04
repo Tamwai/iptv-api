@@ -1,5 +1,6 @@
 # 这是频道名称的别名名单，用于获取接口时将多种名称映射为一个名称的结果，可以提升获取量与准确率
-# 【2026-12-01 合并】保留原配置中 8 个自定义别名词条，已并入上方 CCTV-4 主行末尾
+# 【我的自定义词条】在下方 CCTV-4 行末尾（标有 ↓ 注释处），共 6 条；原 8 条中 CCTV4中文国际、cctv4 已被上游默认词条经格式化归一覆盖，合并时移除，功能无损
+# 注意：同主名两行会后者覆盖前者，自定义词条必须保留在 CCTV-4 行内，不可另起一行
 # 格式：主名（对应demo.txt模板中的频道名称）,别名1,别名2,别名3
 # 支持使用正则表达式匹配别名，以re:开头的别名将被识别为正则表达式，例如CCTV-1,re:(?i)^\s*CCTV[-\s_]*0?1(?![0-9Kk+])[\s\S]*$
 # This is the alias list for channel names, used to map multiple names to a single name when fetching from the interface, improving the fetch volume and accuracy.
@@ -9,6 +10,7 @@
 CCTV-1,re:(?i)^\s*CCTV[-\s_]*0?1(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV1,CCTV-01,CCTV-01_ITV,CCTV-01北联,CCTV-01电信,CCTV-01东联,CCTV-01高码,CCTV-01高清,CCTV-01广西,CCTV-01梅州,CCTV-01咪咕,CCTV-01汝阳,CCTV-01山东,CCTV-01上海,CCTV-01斯特,CCTV-01四川,CCTV-01太原,CCTV-01天津,CCTV-01影视,CCTV-01浙江,CCTV-01重庆,CCTV1综合,CCTV-1综合,CCTV1(B),CCTV1[1920*1080],CCTV1「IPV6」,CCTV1HD,CCTV-1HD,CCTV1-标清,CCTV-1高清,CCTV1-综合,CCTV-1综合ᴴᴰ,央视综合,cctv1-综合,cctv1 8m1080,[BD]cctv1 8m1080,[BD]cctv1,[BD]cctv-1,[BD]cctv1-综合,[BD]cctv-1综合,CCTV1HD 1080P,cctv1,央视综合Pdtv,备用源1:CCTV-1,备用源1:CCTV1,备用源2:CCTV1,CCTV-1 综合,CCTV-01 ITV,中央電視台 綜合頻道,备用源1:CCTV-1 (1080p),CCTV-1綜合,CCTV1綜合
 CCTV-2,re:(?i)^\s*CCTV[-\s_]*0?2(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV2,CCTV-02北联,CCTV-02电信,CCTV-02东联,CCTV-02高码,CCTV-02高清,CCTV-02广西,CCTV-02梅州,CCTV-02咪咕,CCTV-02汝阳,CCTV-02山东,CCTV-02上海,CCTV-02斯特,CCTV-02四川,CCTV-02太原,CCTV-02天津,CCTV-02影视,CCTV-02浙江,CCTV-02重庆,CCTV2财经,CCTV-2财经,CCTV2[1280*720],CCTV2「IPV6」,CCTV20241,CCTV22,CCTV250,CCTV2HD,CCTV-2HD,CCTV2-标清,CCTV2-财经,CCTV-2财经ᴴᴰ,CCTV-2高清,cctv2 高清,cctv2 8m1080,cctv2-财经,[BD]cctv2 8m1080,[BD]cctv2 高清,[BD]cctv-2,[BD]cctv-2财经,[BD]cctv2-财经,CCTV-02,备用源1:CCTV2,CCTV-2 财经
 CCTV-3,re:(?i)^\s*CCTV[-\s_]*0?3(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV3,CCTV-03,CCTV-03_ITV,CCTV-03北联,CCTV-03电信,CCTV-03东联,CCTV-03高码,CCTV-03高清,CCTV-03广西,CCTV-03梅州,CCTV-03咪咕,CCTV-03汝阳,CCTV-03山东,CCTV-03上海,CCTV-03斯特,CCTV-03四川,CCTV-03太原,CCTV-03天津,CCTV-03影视,CCTV-03浙江,CCTV-03重庆,CCTV3综艺,CCTV-3综艺,CCTV3[1920*1080],CCTV3「IPV6」,CCTV3HD,CCTV-3HD,CCTV3-标清,CCTV-3高清,CCTV-3-高清,CCTV3-综艺,CCTV-3综艺ᴴᴰ,cctv3-综艺,cctv3 高清,[BD]cctv3 高清,[BD]cctv3,[BD]cctv-3,[BD]cctv3-综艺,CCTV3HD 1080P,备用源1:CCTV3,CCTV-3 综艺,CCTV-03 ITV
+# ↓ 以下 CCTV-4 行末尾 6 个别名为本机自定义（与上游默认无重复）：cc超,cctv4高清,cctv4国际,cctv4中文国际合,cctv4hd,cc4亚洲
 CCTV-4,re:(?i)^\s*CCTV[-\s_]*0?4(?![0-9Kk+＋])(?!.*(?:欧洲|歐洲|美洲|Europe|America|Americas))(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV4,CCTV-04,CCTV-04_ITV,CCTV-04北联,CCTV-04电信,CCTV-04东联,CCTV-04高码,CCTV-04高清,CCTV-04广西,CCTV-04梅州,CCTV-04咪咕,CCTV-04汝阳,CCTV-04山东,CCTV-04上海,CCTV-04斯特,CCTV-04四川,CCTV-04太原,CCTV-04天津,CCTV-04影视,CCTV-04浙江,CCTV-04重庆,CCTV4[1280*720],CCTV4[1920*1080],CCTV4「IPV6」,CCTV42,CCTV450,CCTV4HD,CCTV-4HD,CCTV-4标清,CCTV-4高清,cctv4-国际,cctv4 高清,cctv-4 中文国际,CCTV-4中文国际,[BD]cctv4 高清,[BD]cctv-4 中文国际,[BD]cctv4,[BD]cctv-4,BD]cctv-4中文国际,CCTV4HD 1080P,CCTV-4亚洲 1080P,cc4中文国际,cc4国际,备用源1:CCTV4,CCTV-04 ITV,cc超,cctv4高清,cctv4国际,cctv4中文国际合,cctv4hd,cc4亚洲
 CCTV-5,re:(?i)^(?!.*(?:\+|＋|plus))(?!\s*CCTV[-\s_]*0?5\s*p(?:\b|[_\s-]))\s*CCTV[-\s_]*0?5(?![0-9Kk])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV5,CCTV-05,CCTV-05_ITV,CCTV-05北联,CCTV-05电信,CCTV-05东联,CCTV-05高码,CCTV-05高清,CCTV-05广西,CCTV-05梅州,CCTV-05咪咕,CCTV-05汝阳,CCTV-05山东,CCTV-05上海,CCTV-05斯特,CCTV-05四川,CCTV-05太原,CCTV-05天津,CCTV-05影视,CCTV-05浙江,CCTV-05重庆,CCTV5体育,CCTV-5 体育,CCTV-5体育（高码率）,CCTV5[1920*1080],CCTV5「IPV6」,CCTV5HD,CCTV-5HD,CCTV5-标清,CCTV-5高清,CCTV-5-高清,CCTV-5高清测试,CCTV5-体育,CCTV-5体育,CCTV-5体育ᴴᴰ,[BD]cctv5 高清,[BD]cctv5,[BD]cctv5-体育,[BD]cctv-5,CCTV5HD 1080P,央视五套,CCTV-05 ITV
 CCTV-5+,re:(?i)^\s*CCTV[-\s_]*0?5\s*(?:\+|＋|p(?:lus)?\b)[\s\S]*$,CCTV5+,CCTV5＋,CCTV5+ 体育赛事,CCTV-5+体育赛事,CCTV5+[1920*1080],CCTV-5+_ITV,CCTV5+「IPV6」,CCTV5+HD,CCTV-5+HD,CCTV-5+北联,CCTV-5+电信,CCTV-5+高码,CCTV-5+高清,CCTV-5+广西,CCTV-5+梅州,CCTV-5+咪咕,CCTV-5+汝阳,CCTV-5+四川,CCTV-5+太原,CCTV5+体育赛事,CCTV5+-体育赛事,CCTV-5+体育赛事ᴴᴰ,CCTV-5+天津,CCTV-5+影视,CCTV-5+浙江,CCTV-5+重庆,CCTV5+斯特,CCTV5+体育,[BD]cctv5 plus 8m1080,[BD]cctv5 plus高清,备用源1:CCTV5+,备用源2:CCTV5+,备用源3:CCTV5+,CCTV-5+ 体育赛事,CCTV-5+ITV,CCTV5P,CCTV-5P,CCTV5Plus,CCTV-5Plus,CCTV 5 Plus,CCTV5 Plus
@@ -22,7 +24,8 @@ CCTV-12,re:(?i)^\s*CCTV[-\s_]*0?12(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【
 CCTV-13,re:(?i)^\s*CCTV[-\s_]*0?13(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV13,CCTV13 新闻,CCTV-13新闻,CCTV13[1920*1080],CCTV13「IPV6」,CCTV1350,CCTV13HD,CCTV-13HD,CCTV-13北联,CCTV13-标清,CCTV-13电信,CCTV-13东联,CCTV-13高码,CCTV-13高清,CCTV-13广西,CCTV-13梅州,CCTV-13咪咕,CCTV-13汝阳,CCTV-13山东,CCTV-13上海,CCTV-13斯特,CCTV-13四川,CCTV-13太原,CCTV-13天津,CCTV13听电视,CCTV13-新闻,CCTV-13新闻ᴴᴰ,CCTV-13影视,CCTV-13浙江,CCTV-13重庆,CCTV13新闻,cctv13 高清,[BD]cctv13,[BD]cctv-13新闻,[BD]cctv13-新闻,CCTV13HD 1080P,备用源1:CCTV13,CCTV-13 新闻,中国中央电视台新闻频道,CCTV13听
 CCTV-14,re:(?i)^\s*CCTV[-\s_]*0?14(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV14,CCTV14 少儿,CCTV-14少儿,CCTV14[1920*1080],CCTV-14_ITV,CCTV14「IPV6」,CCTV1450,CCTV14HD,CCTV-14HD,CCTV-14北联,CCTV14-标清,CCTV-14电信,CCTV-14东联,CCTV-14高码,CCTV-14高清,CCTV-14广西,CCTV-14梅州,CCTV-14咪咕,CCTV-14汝阳,CCTV-14山东,CCTV-14上海,CCTV14-少儿,CCTV-14少儿ᴴᴰ,CCTV-14斯特,CCTV-14四川,CCTV-14太原,CCTV-14天津,CCTV-14影视,CCTV-14浙江,CCTV-14重庆,CCTV14少儿,CCTV少儿,CCTV-少儿,cctv14 高清,[BD]cctv14,[BD]cctv14少儿 高清,[BD]cctv14-少儿,[BD]cctv-14少儿,CCTV14HD 1080P,备用源1:CCTV14,CCTV-14 少儿,CCTV-14 ITV,央视少儿
 CCTV-15,re:(?i)^\s*CCTV[-\s_]*0?15(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV15,CCTV15 音乐,CCTV-15音乐,CCTV-15(音乐),CCTV15[1280*720],CCTV-15_ITV,CCTV15「IPV6」,CCTV150,CCTV1550,CCTV15HD,CCTV-15HD,CCTV-15北联,CCTV15-标清,CCTV-15电信,CCTV-15东联,CCTV-15高码,CCTV-15高清,CCTV-15广西,CCTV-15梅州,CCTV-15咪咕,CCTV-15汝阳,CCTV-15山东,CCTV-15上海,CCTV-15斯特,CCTV-15四川,CCTV-15太原,CCTV-15天津,CCTV15-音乐,CCTV-15音乐ᴴᴰ,CCTV-15影视,CCTV-15浙江,CCTV-15重庆,CCTV15音乐,CCTV音乐,CCTV娱乐,CCTV-娱乐,CCTV-15 音乐,cctv-15音乐,cctv15 高清,[BD]cctv15,[BD]cctv-15音乐,[BD]cctv15-音乐,CCTV15HD 1080P,CCTV-15音乐 1080P,cc娱乐,备用源1:CCTV15,CCTV-15 ITV
-CCTV-16,re:(?i)^\s*CCTV[-\s_]*0?16(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV16,CCTV16 4K,CCTV-16 4K,CCTV16 奥林匹克,CCTV-16 奥林匹克,CCTV-16奥林匹克（5.1环绕声）,CCTV-16奥林匹克4K（5.1环绕声）,CCTV16(4K),CCTV16[1920*1080],CCTV-16_ITV,CCTV16「IPV6」,CCTV16-4K,CCTV-16-4K,CCTV16-4K-25PHLG源,CCTV16HD,CCTV-16HD,CCTV16-奥林匹克,CCTV-16奥林匹克,CCTV16奥林匹克4K,CCTV-16奥林匹克ᴴᴰ,CCTV-16北联,CCTV-16电信,CCTV-16高码,CCTV-16高清,CCTV-16梅州,CCTV-16咪咕,CCTV-16汝阳,CCTV-16太原,CCTV-16天津,CCTV-16影视,CCTV-16浙江,CCTV16体育赛事,cctv16 高清,[BD]cctv16 奥林匹克 高清,[BD]cctv16,CCTV16HD 1080P,CCTV 16 奥林匹克4k,CCTV16奥林匹克,CCTV-16 ITV,cctv16
+CCTV-16,re:(?i)^\s*CCTV[-\s_]*0?16(?![0-9Kk+＋])(?!.*(?:4[Kk]|４K))(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV16,CCTV16 奥林匹克,CCTV-16 奥林匹克,CCTV-16奥林匹克（5.1环绕声）,CCTV16[1920*1080],CCTV-16_ITV,CCTV16「IPV6」,CCTV16HD,CCTV-16HD,CCTV16-奥林匹克,CCTV-16奥林匹克,CCTV-16奥林匹克ᴴᴰ,CCTV-16北联,CCTV-16电信,CCTV-16高码,CCTV-16高清,CCTV-16梅州,CCTV-16咪咕,CCTV-16汝阳,CCTV-16太原,CCTV-16天津,CCTV-16影视,CCTV-16浙江,CCTV16体育赛事,cctv16 高清,[BD]cctv16 奥林匹克 高清,[BD]cctv16,CCTV16HD 1080P,CCTV16奥林匹克,CCTV-16 ITV,cctv16
+CCTV-16 4K,re:(?i)^\s*CCTV[-\s_]*16[\s\S]*4[Kk４Ｋ][\s\S]*$,CCTV16-4K,CCTV-16-4K,CCTV16 4K,CCTV-16 4K,CCTV16(4K),CCTV16奥林匹克4K,CCTV-16奥林匹克4K（5.1环绕声）,CCTV16-4K-25PHLG源,CCTV 16 奥林匹克4k
 CCTV-17,re:(?i)^\s*CCTV[-\s_]*0?17(?![0-9Kk+＋])(?:[-_\s].*|\[.*|\(.*|（.*|【.*)?$,CCTV17,CCTV17 农业农村,CCTV-17 农业农村,CCTV-17农业农村（5.1环绕声）,CCTV17[1920*1080],CCTV-17_ITV,CCTV17「IPV6」,CCTV172,CCTV17HD,CCTV-17HD,CCTV-17北联,CCTV17-标清,CCTV-17电信,CCTV-17高码,CCTV-17高清,CCTV-17广西,CCTV-17梅州,CCTV-17咪咕,CCTV17-农业农村,CCTV-17农业农村,CCTV-17农业农村ᴴᴰ,CCTV-17汝阳,CCTV-17上海,CCTV-17四川,CCTV-17太原,CCTV-17天津,CCTV-17影视,CCTV-17浙江,CCTV-17重庆,CCTV17农业农村,cctv17 高清,[BD]cctv17 农业农村 高清,CCTV17HD 1080P,CCTV-17-农业农村,备用源1:CCTV17,CCTV-17 ITV
 CCTV-4美洲,re:(?i)^\s*CCTV[-\s_]*0?4(?![0-9Kk+])[\s\S]*(?:美洲|America|Americas)[\s\S]*$,CCTV4美洲,CCTV4美洲咪咕,CCTV4中文國際美洲,CCTV4美洲HD,CCTV4中文国际美洲 1080P,cctv4美洲,CCTV-4 美洲
 CCTV-4欧洲,re:(?i)^\s*CCTV[-\s_]*0?4(?![0-9Kk+])[\s\S]*(?:欧洲|歐洲|Europe)[\s\S]*$,CCTV4欧洲,CCTV4欧洲咪咕,CCTV4中文國際歐洲,CCTV4欧洲HD,cctv4欧洲,CCTV-4 欧洲
@@ -226,6 +229,7 @@ AMC电影,AMC电影台,amc电影台,amcmovies,AMC電影台,amc電影台
 海南卫视,海南衛視,海南卫视高清,海南卫视 高清,海南卫视 8m1080,[BD]海南卫视高清,[BD]海南卫视 8m1080,[BD]海南卫视 高清,海南卫视HD,[BD]海南卫视,海南卫视hd,海南卫视频晴,备用源1:海南卫视,海南卫视SD,旅游卫视SD,海南卫视咪咕
 河北卫视,河北衛視,河北卫视高清,河北卫视 高清,河北卫视 8m1080,[BD]河北卫视高清,[BD]河北卫视 8m1080,[BD]河北卫视 高清,河北卫视HD,[BD]河北卫视,河北卫视hd,河北卫视频晴,备用源1:河北卫视,备用源2:河北卫视,Hebei TV (2160p),Hebei TV,Hebei_TV_(2160p),河北卫视SD,Hebei_TV_
 河南卫视,河南衛視,河南卫视高清,河南卫视 高清,河南卫视 8m1080,[BD]河南卫视高清,[BD]河南卫视 8m1080,[BD]河南卫视 高清,河南卫视HD,[BD]河南卫视,河南卫视hd,河南卫视频晴,备用源1:河南卫视,备用源2:河南卫视,河南卫视SD,河南卫视咪咕
+河南卫视4K,re:河南卫视[\s\S]*4[Kk４Ｋ][\s\S]*,河南衛視4K,河南卫视 4K,河南卫视4K高清,河南卫视4K超高清
 黑龙江卫视,黑龍江衛視,黑龙江卫视高清,黑龙江卫视 高清,黑龙江卫视 8m1080,[BD]黑龙江卫视高清,[BD]黑龙江卫视 8m1080,[BD]黑龙江卫视 高清,黑龙江卫视HD,[BD]黑龙江卫视,龙江卫视,黑龙江卫视频晴,黑龙江卫视HEVC,黑龙江卫视_HEVC,黑龙江卫视SD
 湖北卫视,湖北衛視,湖北卫视高清,湖北卫视 高清,湖北卫视 8m1080,[BD]湖北卫视高清,[BD]湖北卫视 8m1080,[BD]湖北卫视 高清,湖北卫视HD,[BD]湖北卫视,湖北卫视hd,湖北卫视频晴,湖北卫视HEVC,湖北卫视_HEVC,备用源1:湖北卫视,湖北卫视SD,湖北卫视咪咕
 吉林卫视,吉林衛視,吉林卫视高清,吉林卫视 高清,吉林卫视 8m1080,[BD]吉林卫视高清,[BD]吉林卫视 8m1080,[BD]吉林卫视 高清,吉林卫视HD,[BD]吉林卫视,吉林卫视hd,吉林卫视频晴,备用源1:吉林卫视,Jilin Satellite TV,吉林卫视SD
@@ -1768,7 +1772,8 @@ Z频道,zchannel,z频道
 榆林新闻综合,榆林电视台新闻综合频道,榆林一套,榆林电视台新闻综合
 榆阳综合,榆阳电视台
 横山综合,横山电视台
-欢笑剧场,sitv欢笑剧场,sitv欢笑剧场4k
+欢笑剧场,sitv欢笑剧场
+欢笑剧场4K,re:欢笑剧场[\s\S]*4[Kk４Ｋ][\s\S]*,欢笑剧场4k,sitv欢笑剧场4k,欢笑剧场 4K,欢笑剧场4K超高清
 欧美影院,欧美影院
 欧美电影,欧美
 歌手2024,歌手2024
@@ -1822,6 +1827,7 @@ Z频道,zchannel,z频道
 求索生活,求索生活
 求索科学,求索科学
 求索纪录,求索纪录
+求索纪录4K,re:求索纪录[\s\S]*4[Kk４Ｋ][\s\S]*,求索纪录 4K,求索纪录4K超高清
 汉中新闻综合,汉中电视台新闻综合频道,汉中一套,汉中电视台新闻综合
 汉台综合,汉台电视台
 汉源综合,汉源电视台

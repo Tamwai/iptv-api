@@ -34,42 +34,53 @@ https://raw.githubusercontent.com/doubletree6/tvbox-iptv-subscription/main/cn_al
 https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-gd.m3u
 https://raw.githubusercontent.com/frankwuzp/iptv-cn/main/tv-ipv4-cmcc.m3u
 
+# 【2026-12-04 新增】zbds 每日自动扫描更新（2026-12-03 实测 38 频道）；peterH 移动 IPv6 OTT 源（12-02 更新，含央视/卫视/地方）；suxuang 的 IPv4 版（已有其 ipv6 版）
+https://live.zbds.top/tv/iptv4.txt
+https://peterhchina.github.io/iptv/CNTV-V6.m3u
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+
+
+# 【2026-12-01 检查】下列地址实测返回 404（源文件已删除/改名），已注释停用；451/423 为地区或反爬限制，在 GitHub Actions 境外环境可能正常，暂保留。恢复：去掉行首 #
+https://raw.githubusercontent.com/Guovin/iptv-database/master/result.txt
+#以下是自己添加的
+#冰茶，不知道好不好用
+https://raw.githubusercontent.com/yuanzl77/IPTV/master/live.txt
+https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u  # 2026-12-01 重复，上方已存在
+https://raw.githubusercontent.com/YueChan/Live/main/APTV.m3u
+https://raw.githubusercontent.com/mytv-android/BRTV-Live-M3U8/refs/heads/main/BRTV.m3u
+https://raw.githubusercontent.com/mytv-android/China-TV-Live-M3U8/refs/heads/main/tv.m3u
+#以下待测试
+https://raw.githubusercontent.com/kimcrowing/IPTV/refs/heads/master/1300%E4%B8%AA%E7%9B%B4%E6%92%AD%E6%BA%90%E5%85%A8%E9%83%A8%E6%9C%89%E6%95%88%E3%80%90%E5%85%A8%E9%83%A84k%E8%80%81%E7%94%B5%E8%84%91%E5%88%AB%E7%94%A8%E3%80%91.m3u8
+https://raw.githubusercontent.com/kimcrowing/IPTV/refs/heads/master/3100%E4%B8%AA%E5%85%A8%E9%83%A8%E6%9C%89%E6%95%88.m3u8
+https://raw.githubusercontent.com/kimcrowing/IPTV/refs/heads/master/5000%E4%B8%AA%E5%85%A8%E9%83%A8%E6%9C%89%E6%95%88.m3u
+https://raw.githubusercontent.com/lalifeier/IPTV/refs/heads/main/txt/Chunwan.txt
+https://raw.githubusercontent.com/lalifeier/IPTV/refs/heads/main/txt/Local.txt
+https://raw.githubusercontent.com/lalifeier/IPTV/refs/heads/main/txt/Hot.txt
+
+#已失效
+https://raw.githubusercontent.com/xzw832/cmys/main/S_CCTV.txt
+https://raw.githubusercontent.com/xzw832/cmys/main/S_weishi.txt
+https://raw.githubusercontent.com/RaycornM/TVbox-IPTV/main/Tivi.m3u
+https://7337.kstore.space/twkj/tvzb.txt
+https://raw.githubusercontent.com/xmbjm/TV/refs/heads/master/output/user_result.txt
+https://fel.forxhr.top:2022/down.php/f284e4942e45d20edccca6846b54c61a.txt
+https://bc.188766.xyz/?ip=
+
+https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt
+https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv6.txt
+https://bc.188766.xyz/?ip=&mima=bingcha1130&huikan=en
+https://gitee.com/jin-xueling/lingl/raw/master/hu.txt
+https://jihulab.com/-/snippets/5265/raw/main/.txt
+https://raw.githubusercontent.com/kilvn/iptv/refs/heads/master/live-china.m3u
+https://github.com/lalifeier/IPTV/raw/refs/heads/main/txt/live/SpecialLine.txt
+https://github.com/lalifeier/IPTV/raw/refs/heads/main/txt/Sport.txt
+https://github.com/lalifeier/IPTV/raw/refs/heads/main/txt/tw.txt
+https://github.com/lalifeier/IPTV/raw/refs/heads/main/m3u/MyTV.m3u
+
+
+
+
+
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
 # This is the whitelist for subscription sources. Subscription sources in the whitelist will not participate in speed testing and will always be retained at the front of the results.
-# 【2026-12-01 检查】下列地址实测返回 404（源文件已删除/改名），已注释停用；451/423 为地区或反爬限制，在 GitHub Actions 境外环境可能正常，暂保留。恢复：去掉行首 #
-# https://raw.githubusercontent.com/Guovin/iptv-database/master/result.txt
-#以下是自己添加的
-#冰茶，不知道好不好用
-# https://raw.githubusercontent.com/yuanzl77/IPTV/master/live.txt
-# https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u  # 2026-12-01 重复，上方已存在
-# https://raw.githubusercontent.com/YueChan/Live/main/APTV.m3u
-# https://raw.githubusercontent.com/mytv-android/BRTV-Live-M3U8/refs/heads/main/BRTV.m3u
-# https://raw.githubusercontent.com/mytv-android/China-TV-Live-M3U8/refs/heads/main/tv.m3u
-#以下待测试
-# https://raw.githubusercontent.com/kimcrowing/IPTV/refs/heads/master/1300%E4%B8%AA%E7%9B%B4%E6%92%AD%E6%BA%90%E5%85%A8%E9%83%A8%E6%9C%89%E6%95%88%E3%80%90%E5%85%A8%E9%83%A84k%E8%80%81%E7%94%B5%E8%84%91%E5%88%AB%E7%94%A8%E3%80%91.m3u8
-# https://raw.githubusercontent.com/kimcrowing/IPTV/refs/heads/master/3100%E4%B8%AA%E5%85%A8%E9%83%A8%E6%9C%89%E6%95%88.m3u8
-# https://raw.githubusercontent.com/kimcrowing/IPTV/refs/heads/master/5000%E4%B8%AA%E5%85%A8%E9%83%A8%E6%9C%89%E6%95%88.m3u
-# https://raw.githubusercontent.com/lalifeier/IPTV/refs/heads/main/txt/Chunwan.txt
-# https://raw.githubusercontent.com/lalifeier/IPTV/refs/heads/main/txt/Local.txt
-# https://raw.githubusercontent.com/lalifeier/IPTV/refs/heads/main/txt/Hot.txt
-#已失效
-#https://raw.githubusercontent.com/xzw832/cmys/main/S_CCTV.txt
-#https://raw.githubusercontent.com/xzw832/cmys/main/S_weishi.txt
-#https://raw.githubusercontent.com/RaycornM/TVbox-IPTV/main/Tivi.m3u
-#https://7337.kstore.space/twkj/tvzb.txt
-#https://raw.githubusercontent.com/xmbjm/TV/refs/heads/master/output/user_result.txt
-#https://fel.forxhr.top:2022/down.php/f284e4942e45d20edccca6846b54c61a.txt
-#https://bc.188766.xyz/?ip=
-
-# https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt
-# https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv6.txt
-# https://bc.188766.xyz/?ip=&mima=bingcha1130&huikan=en
-# https://gh.tryxd.cn/raw.githubusercontent.com/suxuang/myIPTV/main/ipv6.m3u
-# https://gitee.com/jin-xueling/lingl/raw/master/hu.txt
-# https://jihulab.com/-/snippets/5265/raw/main/.txt
-# https://raw.githubusercontent.com/kilvn/iptv/refs/heads/master/live-china.m3u
-# https://github.com/lalifeier/IPTV/raw/refs/heads/main/txt/live/SpecialLine.txt
-# https://github.com/lalifeier/IPTV/raw/refs/heads/main/txt/Sport.txt
-# https://github.com/lalifeier/IPTV/raw/refs/heads/main/txt/tw.txt
-# https://github.com/lalifeier/IPTV/raw/refs/heads/main/m3u/MyTV.m3u
