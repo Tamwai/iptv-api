@@ -39,6 +39,9 @@ https://live.zbds.top/tv/iptv4.txt
 https://peterhchina.github.io/iptv/CNTV-V6.m3u
 https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 
+# 【2026-12-20 新增】freetv 直链版：央视卫视/港澳台/电影/纪录片/新闻，每日自动验活更新（2026-12-19 实测 113 频道、抽样可播）；P2P 版 tvbus 协议与 TVBox 接口不适用，未加
+https://freetv.us.ci/live.m3u
+
 
 # 【2026-12-01 检查】下列地址实测返回 404（源文件已删除/改名），已注释停用；451/423 为地区或反爬限制，在 GitHub Actions 境外环境可能正常，暂保留。恢复：去掉行首 #
 https://raw.githubusercontent.com/Guovin/iptv-database/master/result.txt
