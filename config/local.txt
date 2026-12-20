@@ -60,9 +60,6 @@ TVBPLUS,http://cdn.163189.xyz/live/tvbp/stream.m3u8
 TVBPLUS,http://cdn5.1678520.xyz/live/?id=tvbp
 TVBPLUS,http://aktv_stream1.m16tv.cfd/stream/aktv/tvbplus/AKTV.m3u8
 
-明珠台,http://qjrhc.jydjd.top:2911/udp/224.1.100.2:11111
-明珠台,http://120.198.101.106:9901/tsfile/live/1008_1.m3u8?key=txiptv
-明珠台,http://122.152.202.33/s/81a8a44f/index.m3u8?id=23
 
 中天亚洲台,https://tv.iill.top/litv/4gtv-4gtv109
 中天亚洲台,https://smart.pendy.dpdns.org/Smart.php?id=ctiasia_twn
@@ -282,7 +279,6 @@ Red Bull TV,http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m
 #凤凰卫视资讯台,http://aktv.top/AKTV/live/aktv/null-4/AKTV.m3u8
 #无线新闻台,http://aktv.top/AKTV/live/aktv/null-1/AKTV.m3u8
 #美亚电影台(HK),http://aktv.top/AKTV/live/aktv/hk-1/AKTV.m3u8
-#明珠台,http://aktv.top/AKTV/live/aktv/null-2/AKTV.m3u8
 #东森新闻,http://aktv.top/AKTV/live/aktv2/null/AKTV.m3u8
 #凤凰卫视香港台,http://aktv.top/AKTV/live/aktv/null-5/AKTV.m3u8
 #TVB+,http://aktv.top/AKTV/live/aktv/tvbplus/AKTV.m3u8
@@ -1885,11 +1881,6 @@ CCTV-3,https://gcalic.v.myalicdn.com/gc/syns01_1/index.m3u8
 杭州综合,http://www.flyskyman.cn:4022/rtp/233.50.201.173:5140
 杭州综合,http://www.jeremyoto.com:82/rtp/233.50.201.173:5140
 杭州综合,http://live.xmcdn.com/live/1845/64.m3u8
-杭州明珠,http://goo.bkpcp.top/mg/hzmz
-杭州明珠,http://www.flyskyman.cn:4022/rtp/233.50.201.174:5140
-杭州明珠,http://www.jeremyoto.com:82/rtp/233.50.201.174:5140
-杭州明珠,http://120.198.101.106:9901/tsfile/live/1008_1.m3u8?key=txiptv
-杭州明珠,http://122.152.202.33/s/81a8a44f/index.m3u8?id=23
 杭州生活,http://goo.bkpcp.top/mg/hzsh
 杭州生活,http://www.flyskyman.cn:4022/rtp/233.50.201.175:5140
 杭州生活,http://www.jeremyoto.com:82/rtp/233.50.201.175:5140
