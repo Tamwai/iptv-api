@@ -59,11 +59,9 @@ J Sports 1
 翡翠综合台(北美)
 翡翠台
 翡翠剧集台(北美)
-千禧经典
 TVB娱乐新闻
 TVB星河
 TVB千禧经典
-TVB黄金翡翠
 TVBS亚洲
 TVBS新闻
 TVBS欢乐
@@ -112,7 +110,6 @@ TVB J2
 靖天资讯
 靖天电影
 黄金翡翠台
-寰宇新聞台
 寰宇新闻
 华视
 非凡新闻
@@ -133,12 +130,10 @@ TVB J2
 澳门莲花
 ZooMoo
 viutv6
-Viutv
-VIU
+ViuTV
 tvN
 Thrill
 Taiwan Plus TV
-RTHK32
 Now星影
 Now剧集
 Now华剧
@@ -149,7 +144,6 @@ Nick Jr
 NHK東京総合
 myTV SUPER 18台
 KIX
-J2
 IFUN动漫台
 GOODTV经典音乐河
 france24
@@ -216,14 +210,12 @@ Momo亲子台
 
 港台电视 32
 澳视卫星
-华丽翡翠台
 TVB生活台
 TVB亚洲武侠
 博斯无限二台
 博斯高球二台
 博斯运动二台
 博斯网球台
-博斯运动
 博斯魅力网
 八大优频道
 八大娱乐台
@@ -235,7 +227,6 @@ ELEVEN体育2台
 壹电视电影台
 now新闻台
 now财经台
-三立iNEWS
 TVBS精采台
 台视财经台
 亚洲剧集台
