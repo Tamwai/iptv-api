@@ -68,6 +68,12 @@ https://raw.githubusercontent.com/kilvn/iptv/refs/heads/master/live-china.m3u
 
 
 
+# 【2026-12-20 新增】lhw828稳定源/Titancar98港澳台/liang272/ANOKO1122
+https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_own.m3u
+https://raw.githubusercontent.com/Titancar98/hk-iptv/main/playlist.m3u
+https://liang272.github.io/iptv-guardian/healthy.m3u
+https://raw.githubusercontent.com/ANOKO1122/iptv-zb-zy/master/output/ipv4/result.m3u
+
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
 # This is the whitelist for subscription sources. Subscription sources in the whitelist will not participate in speed testing and will always be retained at the front of the results.
