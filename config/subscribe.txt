@@ -50,7 +50,6 @@ https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
 https://raw.githubusercontent.com/mytv-android/China-TV-Live-M3U8/main/iptv.m3u
 #以下待测试
 
-#已失效
 https://raw.githubusercontent.com/xzw832/cmys/main/S_CCTV.txt
 https://raw.githubusercontent.com/xzw832/cmys/main/S_weishi.txt
 https://raw.githubusercontent.com/RaycornM/TVbox-IPTV/main/Tivi.m3u
@@ -83,7 +82,8 @@ https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
 https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
 https://sub.ottiptv.cc/huyayqk.m3u
 https://sub.ottiptv.cc/douyuyqk.m3u
-https://sub.ottiptv.cc/douyuyqk.m3u
+https://sub.ottiptv.cc/yylunbo.m3u
+
 
 
 
