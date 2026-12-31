@@ -6,17 +6,16 @@
 <meta content="width=device-width, initial-scale=1" name="viewport">
 <title>登录 · 极狐GitLab</title>
 <link as="font" crossorigin="" href="/assets/gitlab-sans/GitLabSans-6a4fea6d8ee9ccfe3ff4bb41e786535757a4d4a700d9d8b1d13ca919c1ef99bc.woff2" rel="preload">
-<link as="font" crossorigin="" href="/assets/gitlab-sans/GitLabSans-Italic-bf9d64314a3857ff9d4e7ce30dc278c81603128a7a72dd8c6432db1df0f097e8.woff2" rel="preload">
 <link as="font" crossorigin="" href="/assets/gitlab-mono/GitLabMono-c4651f97024306103e08d14b21318828d5294a034e389b4ed69d25e792f4cc79.woff2" rel="preload">
 <link as="font" crossorigin="" href="/assets/gitlab-mono/GitLabMono-Italic-06634eae381ae5f7a6295dc1dc60c9ebcd092d2567a8c08f64fc6c30f52a394a.woff2" rel="preload">
 
-<script nonce="/K6QPaC4jS1UDIWkAxscSg==">
+<script nonce="56t/5X6eyHNJYqMz7TF2TQ==">
 //<![CDATA[
 window.gon={};gon.features={"twoStepSignIn":false};
 //]]>
 </script>
 
-<script nonce="/K6QPaC4jS1UDIWkAxscSg==">
+<script nonce="56t/5X6eyHNJYqMz7TF2TQ==">
 //<![CDATA[
 const root = document.documentElement;
 if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
@@ -38,57 +37,51 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e)
 
 
 <meta content="light dark" name="color-scheme">
-<link rel="stylesheet" href="/assets/webpack/styles/application.48de6e47.css" media="(prefers-color-scheme: light)" />
-<link rel="stylesheet" href="/assets/webpack/styles/application_dark.1893a688.css" media="(prefers-color-scheme: dark)" />
+<link rel="stylesheet" href="/assets/webpack/styles/application.69b6c6de.css" media="(prefers-color-scheme: light)" />
+<link rel="stylesheet" href="/assets/webpack/styles/application_dark.c6cd3352.css" media="(prefers-color-scheme: dark)" />
 <link rel="stylesheet" href="/assets/webpack/styles/page_bundles/signin.ce1002c3.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/login.80cb1a5e.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/commit_description.508422ea.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/design_management.fa80b01d.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issuable_list.33ab44ec.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issues_list.41bbb6a7.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issues_show.f01eb919.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/notes_shared.ea1b292a.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/work_items.fd4d166d.css" />
-<link rel="stylesheet" href="/assets/webpack/styles/tailwind.e224e834.css" />
+<link rel="stylesheet" href="/assets/webpack/styles/tailwind.86fd4524.css" />
 
 
 <link rel="stylesheet" href="/assets/webpack/styles/fonts.cb977ab3.css" />
-<link rel="stylesheet" href="/assets/webpack/styles/highlight/themes/white.12d76320.css" media="(prefers-color-scheme: light)" />
-<link rel="stylesheet" href="/assets/webpack/styles/highlight/themes/dark.660920b2.css" media="(prefers-color-scheme: dark)" />
+<link rel="stylesheet" href="/assets/webpack/styles/highlight/themes/white.c27bd728.css" media="(prefers-color-scheme: light)" />
+<link rel="stylesheet" href="/assets/webpack/styles/highlight/themes/dark.d5c76974.css" media="(prefers-color-scheme: dark)" />
 
-<script src="/assets/webpack/runtime.436dd699.bundle.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script src="/assets/webpack/framework.93ca2a31.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script src="/assets/webpack/tracker.3f4daba2.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script nonce="/K6QPaC4jS1UDIWkAxscSg==">
+<script src="/assets/webpack/runtime.93ab84eb.bundle.js" defer="defer" nonce="56t/5X6eyHNJYqMz7TF2TQ=="></script>
+<script src="/assets/webpack/framework.bdfc0bf0.chunk.js" defer="defer" nonce="56t/5X6eyHNJYqMz7TF2TQ=="></script>
+<script src="/assets/webpack/tracker.dae76f32.chunk.js" defer="defer" nonce="56t/5X6eyHNJYqMz7TF2TQ=="></script>
+<script nonce="56t/5X6eyHNJYqMz7TF2TQ==">
 //<![CDATA[
 window.snowplowOptions = {"namespace":"gl","hostname":"jihulab.com:443","postPath":"/-/collect_events","forceSecureTracker":true,"appId":"gitlab_sm"};
 gl = window.gl || {};
-gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-10","data":{"environment":"production","source":"gitlab-rails","client_type":"browser","client_name":"chrome","correlation_id":"01MACQ86YMFN6WA2F89VYKGQ80","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":null,"ultimate_parent_namespace_id":null,"project_id":null,"feature_enabled_by_namespace_ids":null,"realm":"saas","deployment_type":".com","context_generated_at":"2026-12-22T00:34:13.123+08:00","organization_id":1}};
+gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-10","data":{"environment":"production","source":"gitlab-rails","client_type":"browser","client_name":"chrome","correlation_id":"01MB6A8ZHSVGXWHGXXSWJY1M89","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":null,"ultimate_parent_namespace_id":null,"project_id":null,"feature_enabled_by_namespace_ids":null,"realm":"saas","deployment_type":".com","context_generated_at":"2026-12-31T23:07:42.051+08:00","organization_id":1}};
 gl.snowplowPseudonymizedPageUrl = "https://jihulab.com/users/sign_in";
 gl.maskedDefaultReferrerUrl = null;
 gl.ga4MeasurementId = 'G-ENFH3X7M5Y';
-gl.duoEvents = ["ai_question_category","block_slack_duo_mention","perform_completion_worker","receive_slack_duo_mention","process_gitlab_duo_question","agent_platform_session_created","agent_platform_session_dropped","agent_platform_session_finished","agent_platform_session_input_required","agent_platform_session_resumed","agent_platform_session_started","agent_platform_session_stopped","ai_response_time","approve_merge_request_duo_code_review","approve_tool_duo_chat","assign_duo_suggested_reviewer","attach_file_duo_agentic_chat","cancel_session_from_session_pill","cleanup_stuck_agent_platform_session","click_ai_catalog_button_duo_rail","click_analyze_with_duo_on_analytics_dashboard","click_dap_trial_or_paid_empty_state_agent","click_dap_trial_or_paid_empty_state_explore_agents_link","click_dap_trial_or_paid_empty_state_prompt","click_delete_ai_catalog_item_button","click_disable_ai_catalog_item_button","click_duo_agentic_identity_verification_empty_state_verify_account","click_duo_agentic_not_available_empty_state_buy_credits","click_duo_agentic_not_available_empty_state_learn_more","click_duo_agentic_not_available_empty_state_learn_more_credits","click_duo_agentic_not_available_empty_state_start_trial","click_duo_agentic_subscription_expired_learn_more","click_duo_agentic_subscription_expired_upgrade","click_duo_agentic_trial_expired_learn_more","click_duo_agentic_trial_expired_upgrade","click_duo_quick_action","click_duplicate_ai_catalog_item_button","click_element_in_duo_chat","click_enable_ai_catalog_item_button","click_purchase_seats_button_group_duo_pro_home_page","click_through_flow_widget","click_through_session_pill","click_work_item_workplan_implement","close_vulnerability_resolution_merge_request","code_suggestion_accepted_in_ide","code_suggestion_rejected_in_ide","code_suggestion_shown_in_ide","code_suggestions_connection_details_rate_limit_exceeded","code_suggestions_direct_access_rate_limit_exceeded","code_suggestions_rate_limit_exceeded","complete_duo_chat_response","create_ai_catalog_item","create_ai_catalog_item_consumer","create_ai_self_hosted_model","create_duo_suggested_reviewers","create_vulnerability_resolution_merge_request","default_answer","delete_ai_catalog_item","delete_ai_catalog_item_consumer","delete_ai_self_hosted_model","deny_tool_duo_chat","dismiss_sast_vulnerability_false_positive_analysis","dismiss_secret_detection_vulnerability_false_positive_analysis","duo_code_review_default_level_changed","duo_workflow_workload_completed","enable_duo_code_review_by_default_marked_pending","encounter_duo_code_review_error_during_review","error_answer","exceeded_third_party_agents_direct_access_rate_limit","excluded_files_from_duo_code_review","execute_llm_method","explain_code","explain_vulnerability","failed_workflow_token_revocation","filter_ai_fp","find_no_issues_duo_code_review_after_review","find_nothing_to_review_duo_code_review_on_mr","finish_duo_workflow_execution","finish_vulnerability_bulk_duo_workflow","fix_code","fix_pipeline_suggestion_applied","fix_pipeline_suggestion_posted","generate_merge_commit_message","generate_resolve_dependency_bump_pipeline","i_quickactions_q","include_repository_xray_data_into_code_generation_prompt","ingest_ai_audit_events_batch","maximize_duo_chat_panel","mention_gitlabduo_in_mr_comment","merge_vulnerability_resolution_merge_request","minimize_duo_chat_panel","navigate_retry_alternative_duo_agentic_chat","post_comment_duo_code_review_on_diff","process_gitlab_duo_slash_command","publish_duo_code_review_comments","react_thumbs_down_on_duo_code_review_comment","react_thumbs_up_on_duo_code_review_comment","recommend_tool_duo_chat","refactor_code","reject_file_attachment_duo_agentic_chat","report_agent_platform_token_usage","report_duo_chat_token_usage","reported_sast_vulnerability_false_positive_analysis","reported_secret_detection_vulnerability_false_positive_analysis","request_ask_help","request_duo_chat_response","request_duo_vulnerability_resolution","request_review_duo_code_review_on_mr_by_author","request_review_duo_code_review_on_mr_by_non_author","resize_duo_chat_panel","resolve_ai_catalog_flow_sub_items","restore_ai_catalog_item","retry_duo_workflow_execution","retry_failed_duo_agentic_chat","retry_message_duo_agentic_chat","retry_succeeded_duo_agentic_chat","search_duo_workflow_sessions","select_duo_agentic_chat_predefined_prompt","select_effort_level_duo_agentic_chat","skip_resolve_dependency_bump_workflow","start_duo_workflow_execution","start_vulnerability_bulk_duo_workflow","submit_dap_trial_or_paid_empty_state_message","submit_file_attachments_duo_agentic_chat","submit_gitlab_duo_question","submit_slash_command_duo_agentic_chat","summarize_new_merge_request","summarize_review","tokens_per_embedding","tokens_per_user_request_prompt","tokens_per_user_request_response","tool_failed_duo_chat","tool_succeeded_duo_chat","trigger_ai_catalog_item","trigger_resolve_dependency_bump_workflow","trigger_sast_vulnerability_fp_detection_workflow","trigger_sast_vulnerability_resolution_workflow","trigger_secret_detection_vulnerability_fp_detection_workflow","trigger_slack_duo","troubleshoot_job","update_ai_catalog_item","update_ai_catalog_item_consumer","update_ai_self_hosted_model","update_model_selection_feature","update_self_hosted_ai_feature_to_vendored_model","view_ai_catalog_item","view_ai_catalog_item_index","view_ai_catalog_project_catalog","view_ai_catalog_project_managed","view_dap_trial_or_paid_empty_state","view_duo_agentic_identity_verification_empty_state","view_duo_agentic_not_available_empty_state","view_duo_agentic_subscription_expired_empty_state","view_duo_agentic_trial_expired_empty_state","write_tests"];
+gl.duoEvents = ["ai_question_category","block_slack_duo_mention","perform_completion_worker","receive_slack_duo_mention","process_gitlab_duo_question","agent_platform_session_created","agent_platform_session_dropped","agent_platform_session_finished","agent_platform_session_input_required","agent_platform_session_resumed","agent_platform_session_started","agent_platform_session_stopped","ai_response_time","apply_filter_on_agent_sessions","approve_merge_request_duo_code_review","approve_tool_duo_chat","assign_duo_suggested_reviewer","attach_file_duo_agentic_chat","attach_image_to_duo_prompt_in_mobile_app","cancel_duo_session_in_mobile_app","cancel_session_from_session_pill","choose_duo_agent_in_mobile_app","choose_duo_model_in_mobile_app","choose_duo_project_in_mobile_app","cleanup_stuck_agent_platform_session","click_ai_catalog_button_duo_rail","click_analyze_with_duo_on_analytics_dashboard","click_dap_trial_or_paid_empty_state_agent","click_dap_trial_or_paid_empty_state_explore_agents_link","click_dap_trial_or_paid_empty_state_prompt","click_delete_ai_catalog_item_button","click_disable_ai_catalog_item_button","click_duo_agentic_identity_verification_empty_state_verify_account","click_duo_agentic_not_available_empty_state_buy_credits","click_duo_agentic_not_available_empty_state_learn_more","click_duo_agentic_not_available_empty_state_learn_more_credits","click_duo_agentic_not_available_empty_state_start_trial","click_duo_agentic_subscription_expired_learn_more","click_duo_agentic_subscription_expired_upgrade","click_duo_agentic_trial_expired_learn_more","click_duo_agentic_trial_expired_upgrade","click_duo_quick_action","click_duplicate_ai_catalog_item_button","click_element_in_duo_chat","click_enable_ai_catalog_item_button","click_purchase_seats_button_group_duo_pro_home_page","click_session_in_agent_sessions_list","click_through_flow_widget","click_through_session_pill","click_view_session_action_on_session_started_toast","click_view_session_link_in_note_session_bar","click_work_item_workplan_implement","close_vulnerability_resolution_merge_request","code_suggestion_accepted_in_ide","code_suggestion_rejected_in_ide","code_suggestion_shown_in_ide","code_suggestions_connection_details_rate_limit_exceeded","code_suggestions_direct_access_rate_limit_exceeded","code_suggestions_rate_limit_exceeded","complete_duo_chat_response","connection_lost_duo_agentic_chat","create_ai_catalog_item","create_ai_catalog_item_consumer","create_ai_self_hosted_model","create_business_logic_security_scan","create_duo_suggested_reviewers","create_vulnerability_resolution_merge_request","default_answer","delete_ai_catalog_item","delete_ai_catalog_item_consumer","delete_ai_self_hosted_model","delete_duo_conversation_in_mobile_app","deny_tool_duo_chat","dismiss_sast_vulnerability_false_positive_analysis","dismiss_secret_detection_vulnerability_false_positive_analysis","duo_code_review_default_level_changed","duo_workflow_workload_completed","edit_duo_prompt_again_in_mobile_app","enable_duo_code_review_by_default_marked_pending","encounter_duo_code_review_error_during_review","error_answer","exceeded_third_party_agents_direct_access_rate_limit","excluded_files_from_duo_code_review","execute_llm_method","explain_code","explain_vulnerability","failed_workflow_token_revocation","filter_ai_fp","find_no_issues_duo_code_review_after_review","find_nothing_to_review_duo_code_review_on_mr","finish_duo_workflow_execution","finish_vulnerability_bulk_duo_workflow","fix_code","fix_pipeline_suggestion_applied","fix_pipeline_suggestion_posted","generate_merge_commit_message","generate_resolve_dependency_bump_pipeline","i_quickactions_q","include_repository_xray_data_into_code_generation_prompt","ingest_ai_audit_events_batch","maximize_duo_chat_panel","mention_gitlabduo_in_issue_comment","mention_gitlabduo_in_mr_comment","merge_vulnerability_resolution_merge_request","minimize_duo_chat_panel","navigate_retry_alternative_duo_agentic_chat","navigate_retry_alternative_in_mobile_app","open_duo_chat_from_item_in_mobile_app","post_comment_duo_code_review_on_diff","process_gitlab_duo_slash_command","publish_duo_code_review_comments","queue_prompt_while_streaming_in_mobile_app","react_thumbs_down_on_duo_code_review_comment","react_thumbs_up_on_duo_code_review_comment","recommend_tool_duo_chat","reconnect_duo_agentic_chat","reconnect_failed_duo_agentic_chat","reconnect_resumed_duo_agentic_chat","refactor_code","reject_file_attachment_duo_agentic_chat","report_agent_platform_token_usage","report_duo_chat_token_usage","reported_sast_vulnerability_false_positive_analysis","reported_secret_detection_vulnerability_false_positive_analysis","request_ask_help","request_duo_chat_response","request_duo_vulnerability_resolution","request_review_duo_code_review_on_mr_by_author","request_review_duo_code_review_on_mr_by_non_author","reset_duo_chat_in_mobile_app","resize_duo_chat_panel","resolve_ai_catalog_flow_sub_items","respond_to_flow_handoff_in_mobile_app","respond_to_tool_approval_in_mobile_app","restore_ai_catalog_item","retry_duo_message_in_mobile_app","retry_duo_session_in_mobile_app","retry_duo_workflow_execution","retry_failed_duo_agentic_chat","retry_message_duo_agentic_chat","retry_succeeded_duo_agentic_chat","search_duo_workflow_sessions","select_duo_agentic_chat_predefined_prompt","select_duo_prompt_suggestion_in_mobile_app","select_effort_level_duo_agentic_chat","send_duo_chat_prompt_in_mobile_app","set_duo_default_group_in_mobile_app","skip_resolve_dependency_bump_workflow","start_duo_session_in_mobile_app","start_duo_workflow_execution","start_vulnerability_bulk_duo_workflow","stop_duo_chat_turn_in_mobile_app","submit_dap_trial_or_paid_empty_state_message","submit_file_attachments_duo_agentic_chat","submit_gitlab_duo_question","submit_slash_command_duo_agentic_chat","summarize_new_merge_request","summarize_review","toggle_duo_web_search_in_mobile_app","toggle_server_side_turns_in_mobile_app","tokens_per_embedding","tokens_per_user_request_prompt","tokens_per_user_request_response","tool_failed_duo_chat","tool_succeeded_duo_chat","trigger_ai_catalog_item","trigger_resolve_dependency_bump_workflow","trigger_sast_vulnerability_fp_detection_workflow","trigger_sast_vulnerability_resolution_workflow","trigger_secret_detection_vulnerability_fp_detection_workflow","trigger_slack_duo","troubleshoot_job","update_ai_catalog_item","update_ai_catalog_item_consumer","update_ai_self_hosted_model","update_model_selection_feature","update_self_hosted_ai_feature_to_vendored_model","use_dictation_in_mobile_app","view_agent_sessions_list","view_ai_catalog_item","view_ai_catalog_item_index","view_ai_catalog_project_catalog","view_ai_catalog_project_managed","view_dap_trial_or_paid_empty_state","view_duo_agentic_identity_verification_empty_state","view_duo_agentic_not_available_empty_state","view_duo_agentic_subscription_expired_empty_state","view_duo_agentic_trial_expired_empty_state","write_tests"];
 gl.onlySendDuoEvents = true;
 
 
 //]]>
 </script>
 
-<script src="/assets/locale/zh_CN/app-63459e0601653ec19bab6a7e829994e56216e190d6f6be79be2e6ca878e84dff.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
+<script src="/assets/locale/zh_CN/app-ce66e79f622a58cad61f4d1f264669ad2fd36237f86dc514f92ac6daff8a9395.js" defer="defer" nonce="56t/5X6eyHNJYqMz7TF2TQ=="></script>
 
 
-<script src="/assets/webpack/vue3_runtime.3a1fb947.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script src="/assets/webpack/gitlab_ui.6644f465.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script src="/assets/webpack/main_shared.b8c1b266.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script src="/assets/webpack/62011.c81ac76d.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script src="/assets/webpack/39611.91a00f49.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script src="/assets/webpack/12269.1260bd5f.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script src="/assets/webpack/13745.2489a640.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script src="/assets/webpack/18343.ab9aed95.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script src="/assets/webpack/super_sidebar.1dec2a52.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
+<script src="/assets/webpack/vue3_runtime.4a4ef2c3.chunk.js" defer="defer" nonce="56t/5X6eyHNJYqMz7TF2TQ=="></script>
+<script src="/assets/webpack/gitlab_ui.08813d33.chunk.js" defer="defer" nonce="56t/5X6eyHNJYqMz7TF2TQ=="></script>
+<script src="/assets/webpack/main_shared.9786ef86.chunk.js" defer="defer" nonce="56t/5X6eyHNJYqMz7TF2TQ=="></script>
+<script src="/assets/webpack/super_sidebar.4dd81189.chunk.js" defer="defer" nonce="56t/5X6eyHNJYqMz7TF2TQ=="></script>
 
-<script src="/assets/webpack/main.2a583f7f.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script src="/assets/webpack/68793.fa3934a9.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
-<script src="/assets/webpack/pages.sessions.new.232b2ee2.chunk.js" defer="defer" nonce="/K6QPaC4jS1UDIWkAxscSg=="></script>
+<script src="/assets/webpack/main.cc46ec55.chunk.js" defer="defer" nonce="56t/5X6eyHNJYqMz7TF2TQ=="></script>
+<script src="/assets/webpack/pages.sessions.new.85b0b0cd.chunk.js" defer="defer" nonce="56t/5X6eyHNJYqMz7TF2TQ=="></script>
 
 
 
 
 <meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="eaXwYaf6kiO3wj8ckMRa3JH_GatlvO1zCEjReO4phpBZZp5CGvFUARX96oF8Psobf1JCrqkpnCHhZyTW8PMgJw" />
-<meta name="csp-nonce" content="/K6QPaC4jS1UDIWkAxscSg==" />
+<meta name="csrf-token" content="v6ji8XLGNz-ayxnRE-ekaB5hOYiVJsEGyDI8UJK-NYfvoHTQOsJQmiAszaW2IzyJax5NZtMK85FattyCgcBpHg" />
+<meta name="csp-nonce" content="56t/5X6eyHNJYqMz7TF2TQ==" />
 <meta name="action-cable-url" content="/-/cable" />
 <link crossorigin="use-credentials" href="/-/manifest.json" rel="manifest">
 <link rel="icon" type="image/png" href="/assets/favicon-38c68182b75b4b49f32c22038504d6ca980eac32e6d2ddea1d0f828babfb98b5.png" id="favicon" data-original-href="/assets/favicon-38c68182b75b4b49f32c22038504d6ca980eac32e6d2ddea1d0f828babfb98b5.png" />
@@ -99,7 +92,7 @@ gl.onlySendDuoEvents = true;
 
 <!-- Tencent RUM -->
 <script src="https://cdn-go.cn/aegis/aegis-sdk/latest/aegis.min.js" type="text/javascript"></script>
-<script nonce="/K6QPaC4jS1UDIWkAxscSg==">
+<script nonce="56t/5X6eyHNJYqMz7TF2TQ==">
 //<![CDATA[
 ;var aegis = new Aegis({
     id: 'lYKjL8AgQDn7M6aqwe',
@@ -127,7 +120,7 @@ window.addEventListener("unhandledrejection", function(err){
 
 </div>
 
-<script nonce="/K6QPaC4jS1UDIWkAxscSg==">
+<script nonce="56t/5X6eyHNJYqMz7TF2TQ==">
 //<![CDATA[
 gl = window.gl || {};
 gl.client = {"isChrome":true,"isWindows":true};
@@ -140,10 +133,13 @@ gl.client = {"isChrome":true,"isWindows":true};
 <div class="gl-h-full borderless gl-flex gl-flex-wrap">
 <div class="container">
 <div class="content">
+<div class="rate-limit-alert-container flash-container-page sticky">
+<div class="js-rate-limit-alert-container"></div>
+</div>
 <div class="flash-container flash-container-page sticky" data-testid="flash-container">
 <div class="gl-alert gl-alert-info gl-alert-not-dismissible" role="alert">
 <div class="gl-alert-icon-container">
-<svg class="s16 gl-alert-icon gl-alert-icon-no-title" data-testid="information-o-icon"><use href="/assets/icons-f014a68772696bcada1c84627b16455748ceac2ea96359a077e363ce876a353b.svg#information-o"></use></svg>
+<svg class="s16 gl-alert-icon gl-alert-icon-no-title" data-testid="information-o-icon"><use href="/assets/icons-9f3f5f6a0f790c2f467ef3babc609f1790ef959c50edb031778c143b7bc9735a.svg#information-o"></use></svg>
 </div>
 <div class="gl-alert-content" role="alert">
 <div class="gl-alert-body">
@@ -155,6 +151,8 @@ gl.client = {"isChrome":true,"isWindows":true};
 
 </div>
 <div class="gl-alert-actions">
+
+
 <a class="gl-button btn btn-sm btn-default btn-confirm" href="/users/sign_up"><span class="gl-button-text">
 立即注册
 </span>
@@ -185,7 +183,7 @@ JihuLab.com 免费试用 90 天
 <div data-app-data="{&quot;sign_in_path&quot;:&quot;/users/sign_in&quot;,&quot;users_sign_in_path_path&quot;:&quot;/users/sign_in_path&quot;,&quot;passkeys_sign_in_path&quot;:&quot;/users/passkeys/sign_in&quot;,&quot;is_unconfirmed_email&quot;:false,&quot;new_user_confirmation_path&quot;:&quot;/users/confirmation/new&quot;,&quot;new_password_path&quot;:&quot;/users/password/new&quot;,&quot;show_captcha&quot;:false,&quot;is_remember_me_enabled&quot;:true,&quot;show_passkey_immediately&quot;:false}" id="js-sign-in-form">
 <div class="gl-spinner-container gl-my-5" role="status"><span aria-hidden class="gl-spinner gl-spinner-md gl-spinner-dark !gl-align-text-bottom"></span><span class="gl-sr-only !gl-absolute">加载中</span>
 </div>
-<form action="/users/sign_in" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="qTNXqlno6084APbYcUTmbak_GmRNJiwZKdU1tNQsbaSJ8DmJ5OMtbZo_I0WdvnaqR5JBYYGzXUvA-sAayvbLEw" autocomplete="off" /><input data-js-name="login" autocomplete="off" type="hidden" name="user[login]" id="user_login" />
+<form action="/users/sign_in" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="M5TgNcLjrhK0qdvh1k6hoPKFjKfhc76Q-p9eoN0qVPxjnHYUiufJtw5OD5VzijlBh_r4SadfjAdoG75yzlQIZQ" autocomplete="off" /><input data-js-name="login" autocomplete="off" type="hidden" name="user[login]" id="user_login" />
 <input data-js-name="password" autocomplete="off" type="hidden" name="user[password]" id="user_password" />
 <input data-js-name="rememberMe" autocomplete="off" type="hidden" name="user[remember_me]" id="user_remember_me" />
 </form></div>
@@ -214,7 +212,7 @@ GitHub
 
 </span>
 
-</button><input type="hidden" name="authenticity_token" value="ugA8VDN7wxOpoUCy-0OFGe77EyFGsGabP1rJkrf44sKaw1J3jnAFMQuelS8XuRXeAFZIJIolF8nWdTw8qSJEdQ" autocomplete="off" /></form>
+</button><input type="hidden" name="authenticity_token" value="uPv8jMaU7y-ewuRQ9-MqfitwXoyaGqK-QEemFBBQE8fo82qtjpCIiiQlMCRSJ7KfXg8qYtw2kCnSw0bGAy5PXg" autocomplete="off" /></form>
 <form class="js-omniauth-form" method="post" action="/users/auth/gitlab"><button class="gl-button btn btn-block btn-md btn-default " data-testid="gitlab-oauth-login-button" type="submit"><span class="gl-button-text">
 <img alt="GitLab.com" title="Sign in with GitLab.com" class="gl-button-icon lazy" data-src="/assets/auth_buttons/gitlab_64-eb77c90e0555afca68178b30026ef7ac5b67f5a1f5884b932ad28f75908b8093.png" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />
 <span class="gl-button-text">
@@ -223,7 +221,7 @@ GitLab.com
 
 </span>
 
-</button><input type="hidden" name="authenticity_token" value="KvW4mipN7-yJbBJXqho1fb3YjcsbQBT38Asgd-fvM1IKNta5l0YpzitTx8pG4KW6U3XWztfVZaUZJNXZ-TWV5Q" autocomplete="off" /></form>
+</button><input type="hidden" name="authenticity_token" value="TUFSAc0IsqG5WIyOh1i77Q39D5VD0rmZiWrBAsD5YD0dScQghQzVBAO_WPoinCMMeIJ7ewX-iw4b7iHQ04c8pA" autocomplete="off" /></form>
 <form class="js-omniauth-form" method="post" action="/users/auth/dingtalk"><button class="gl-button btn btn-block btn-md btn-default " type="submit"><span class="gl-button-text">
 <img alt="DingTalk" title="Sign in with DingTalk" class="gl-button-icon lazy" data-src="/assets/auth_buttons/dingtalk_64-c7624974976f67c2d47b4dee8afdbc1f092b8892173beb4bf7fa87d4db473a33.png" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />
 <span class="gl-button-text">
@@ -232,7 +230,7 @@ DingTalk
 
 </span>
 
-</button><input type="hidden" name="authenticity_token" value="0qD42scZEBwEEp8n_CX1PUghAodDvar9HQFZqFKJIRjyY5b5ehLWPqYtSroQ32X6poxZgo8o26_0LqwGTFOHrw" autocomplete="off" /></form>
+</button><input type="hidden" name="authenticity_token" value="yaQOOIAZLH5c1I7TZa3k1iRhBMl-v9zbuZxS7httEF2ZrJgZyB1L2-YzWqfAaXw3UR5wJziT7kwrGLI8CBNMxA" autocomplete="off" /></form>
 <form class="js-omniauth-form" method="post" action="/users/auth/alicloud"><button class="gl-button btn btn-block btn-md btn-default " type="submit"><span class="gl-button-text">
 <img alt="AliCloud" title="Sign in with AliCloud" class="gl-button-icon lazy" data-src="/assets/auth_buttons/alicloud_64-437c38bde3ff6e54cc459dba9ad0a75d09dac5be809198b8d0fe1acfa98ce312.png" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />
 <span class="gl-button-text">
@@ -241,7 +239,7 @@ AliCloud
 
 </span>
 
-</button><input type="hidden" name="authenticity_token" value="n7GasDGbI7Fqev5yjboIwayoEh6x0ptqFomn55MEOYa_cvSTjJDlk8hFK-9hQJgGQgVJG31H6jj_plJJjd6fMQ" autocomplete="off" /></form>
+</button><input type="hidden" name="authenticity_token" value="1_0K1_enEqWm0kj3XLAFuvZQ7G77aR10iykVuEFjPDyH9Zz2v6N1ABw1nIP5dJ1bgy-YgL1FL-MZrfVqUh1gpQ" autocomplete="off" /></form>
 <form class="js-omniauth-form" method="post" action="/users/auth/bitbucket"><button class="gl-button btn btn-block btn-md btn-default " type="submit"><span class="gl-button-text">
 <img alt="Bitbucket" title="Sign in with Bitbucket" class="gl-button-icon lazy" data-src="/assets/auth_buttons/bitbucket_64-0cd7eedf4696ca8417d8665d8f554e11861fe475356f22cf011aa2c05b859e70.png" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />
 <span class="gl-button-text">
@@ -250,7 +248,16 @@ Bitbucket
 
 </span>
 
-</button><input type="hidden" name="authenticity_token" value="Ytj_rxvi-IKZu0bN1-Ehnhpghb1BJ7t1fs66ZbzrGnpCG5GMpuk-oDuEk1A7G7FZ9M3euI2yyieX4U_LojG8zQ" autocomplete="off" /></form>
+</button><input type="hidden" name="authenticity_token" value="fl4XO21drbdgiz-MdLqDs10BnszNxbg9UHOkKLMMvBcuVoEaJVnKEtps6_jRfhtSKH7qIovpiqrC90T6oHLgjg" autocomplete="off" /></form>
+<form class="js-omniauth-form" method="post" action="/users/auth/feishu"><button class="gl-button btn btn-block btn-md btn-default " type="submit"><span class="gl-button-text">
+<img alt="Feishu" title="Sign in with Feishu" class="gl-button-icon lazy" data-src="/assets/auth_buttons/feishu_64-8aaab18dcb2992e7d58e4e15f6928735d527d4b4a4eb3cb417c80c0e4e88a843.png" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />
+<span class="gl-button-text">
+Feishu
+</span>
+
+</span>
+
+</button><input type="hidden" name="authenticity_token" value="Y5YoWVqTgjX1xeDvIcpgLGTbm51ReVhRVos-HCEk_Kkznr54EpflkE8iNJuEDvjNEaTvcxdVasbED97OMlqgMA" autocomplete="off" /></form>
 <div class="gl-form-checkbox custom-control custom-checkbox">
 <input type="checkbox" name="js-remember-me-omniauth" id="js-remember-me-omniauth" class="custom-control-input" />
 <label class="custom-control-label" for="js-remember-me-omniauth"><span>记住账号
